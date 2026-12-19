@@ -1,3 +1,10 @@
+<!-- 
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:00DBDE,50:007CF0,100:7928CA&text=ARYAN%20AMBAST&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20PROBLEM%20SOLVER&descAlignY=58&animation=twinkling" /> -->
+
+</div>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2000&pause=500&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=Hi%2C+I'm+Aryan+Ambast;Full+Stack+Developer;Knight+at+LeetCode;Pupil+at+Codeforces;Welcome+to+my+GitHub!" />
 </div>
@@ -43,27 +50,77 @@ const aryan = {
 
 ---
 
-<h2 align="center">⚡ MY TECH ARSENAL ⚡</h2>
+
+<h1 align="center">⚡ TECH ARSENAL ⚡</h1>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,express,postgres,firebase,html,css,git,github,vscode&perline=7" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=My+Developer+Toolkit;Technologies+I+Build+With;Always+Learning+New+Things" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/01-FRONTEND-00D9FF?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/02-BACKEND-9B59FF?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/03-DATABASE-00D9FF?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/04-LANGUAGES%20%26%20TOOLS-9B59FF?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2000&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=Eat();+Sleep();+Code();+Repeat();;Building+the+Future+One+Commit+at+a+Time" />
 
 </div>
+
+
+
 
 ---
 
-## 📊 GITHUB STATISTICS
+
+<h2 align="center">📊 MY GITHUB DASHBOARD</h2>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=iambast&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iambast&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
 
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=iambast&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iambast&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=iambast&theme=tokyo-night&hide_border=true" />
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=iambast&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<!-- <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=iambast&theme=tokyo-night&hide_border=true&area=true" /> -->
 
 </div>
+
+
+
 
 ---
 
