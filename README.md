@@ -1,7 +1,6 @@
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=800&lines=HEY%2C+I'M+ARYAN+AMB​AST;FULL+STACK+DEVELOPER;DSA+%7C+PROBLEM+SOLVER;WELCOME+TO+MY+GITHUB+PROFILE" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2000&pause=500&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=Hi%2C+I'm+Aryan+Ambast;Full+Stack+Developer;Knight+at+LeetCode;Pupil+at+Codeforces;Welcome+to+my+GitHub!" />
+</div>
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450" />
 
@@ -36,7 +35,7 @@ const aryan = {
 
 ---
 
-## ⚡ TECH ARSENAL
+<h2 align="center">⚡ MY TECH ARSENAL ⚡</h2>
 
 <div align="center">
 
