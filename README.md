@@ -71,7 +71,7 @@ const aryan = {
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,graphql,postman&theme=dark" />;
 
 <br/><br/>
 
@@ -79,7 +79,7 @@ const aryan = {
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,firebase,supabase,mongodb&theme=dark" />
 
 <br/><br/>
 
