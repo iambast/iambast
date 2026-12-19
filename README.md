@@ -21,7 +21,6 @@ const aryan = {
     name: "Aryan Ambast",
     college: "BIT Mesra",
     role: "Full Stack Developer",
-    company: "Microland",
     achievements: [
         "LeetCode Knight",
         "Codeforces Pupil"
@@ -29,7 +28,7 @@ const aryan = {
     interests: [
         "Full Stack Development",
         "Data Structures & Algorithms",
-        "Competitive Programming"
+        "Problem Solver"
     ],
     currentlyLearning: "Building scalable applications"
 };
