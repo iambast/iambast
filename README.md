@@ -33,6 +33,14 @@ const aryan = {
 };
 ```
 
+<h2 align="center">⚡ DEVELOPER TERMINAL ⚡</h2>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=1800&pause=700&color=00FF41&center=true&vCenter=true&width=650&height=180&lines=%24+whoami;Aryan+Ambast+%7C+Full+Stack+Developer+%7C+DSA+Problem+Solver;%24+cat+skills.txt;React+%7C+Next.js+%7C+REST+%7C+GraphQL+%7C+CPP+%7C+TypeScript;%24+echo+%22Keep+Building%22;Code.+Debug.+Repeat." />
+
+</div>
+
 ---
 
 <h2 align="center">⚡ MY TECH ARSENAL ⚡</h2>
