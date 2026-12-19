@@ -1,16 +1,94 @@
-## Hi there 👋
 
-<!--
-**iambast/iambast** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=800&lines=HEY%2C+I'M+ARYAN+AMB​AST;FULL+STACK+DEVELOPER;DSA+%7C+PROBLEM+SOLVER;WELCOME+TO+MY+GITHUB+PROFILE" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450" />
+
+### `> Building things. Solving problems. Learning every day.`
+
+[![GitHub](https://img.shields.io/badge/GitHub-iambast-black?style=for-the-badge&logo=github)](https://github.com/iambast)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+
+</div>
+
+---
+
+## 👨‍💻 WHO AM I?
+
+```javascript
+const aryan = {
+    name: "Aryan Ambast",
+    college: "BIT Mesra",
+    role: "Full Stack Developer",
+    company: "Microland",
+    achievements: [
+        "LeetCode Knight",
+        "Codeforces Pupil"
+    ],
+    interests: [
+        "Full Stack Development",
+        "Data Structures & Algorithms",
+        "Competitive Programming"
+    ],
+    currentlyLearning: "Building scalable applications"
+};
+```
+
+---
+
+## ⚡ TECH ARSENAL
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,express,postgres,firebase,html,css,git,github,vscode&perline=7" />
+
+</div>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=iambast&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=iambast&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=iambast&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 WATCH MY CONTRIBUTIONS GET EATEN!
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/iambast/iambast/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+---
+
+## 💬 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/iambast">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+<div align="center">
+
+### ⚡ CODE. DEBUG. BUILD. REPEAT.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+
+</div>
