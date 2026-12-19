@@ -62,9 +62,11 @@ const aryan = {
 ## 🐍 WATCH MY CONTRIBUTIONS GET EATEN!
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/iambast/iambast/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
+  <img
+    src="https://raw.githubusercontent.com/iambast/iambast/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="Contribution Snake"
+  />
 </div>
 
 ---
